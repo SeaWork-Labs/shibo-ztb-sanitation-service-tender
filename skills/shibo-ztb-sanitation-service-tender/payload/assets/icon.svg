@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="环卫服务招标信息助手">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A9761B"/>
+      <stop offset="1" stop-color="#E8B44A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#F2CB7A"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#F8DFAC"/>
+
+  <!-- waste bin -->
+  <path d="M375 390 L465 390 L465 420 L375 420 Z" fill="#FFFFFF"/>
+  <path d="M290 420 L550 420 L550 470 L290 470 Z" fill="#FFFFFF"/>
+  <path d="M300 470 L540 470 L518 740 L322 740 Z" fill="#FFFFFF"/>
+  <line x1="330" y1="560" x2="530" y2="560" stroke="#F2C14E" stroke-width="16"/>
+  <line x1="338" y1="640" x2="522" y2="640" stroke="#F2C14E" stroke-width="16"/>
+
+  <!-- broom -->
+  <line x1="700" y1="300" x2="620" y2="500" stroke="#F2C14E" stroke-width="24" stroke-linecap="round"/>
+  <path d="M590 500 L650 500 L690 640 L550 640 Z" fill="#FFFFFF"/>
+
+  <!-- golden ground line -->
+  <line x1="250" y1="790" x2="790" y2="790" stroke="#F2C14E" stroke-width="20" stroke-linecap="round"/>
+</svg>
